@@ -1,0 +1,4791 @@
+{
+  "scope": "Raw-annotation metadata audit; not historical split reconstruction, not VLM inference, not independent-plate validation.",
+  "seed": 42,
+  "numpy_version": "2.3.5",
+  "input_sha256": "1b9e5511543b9766604415de786eb84020221a8882401bd3d54812e1e0953722",
+  "records": 16501,
+  "unique_ids": 16501,
+  "unique_filenames": 592,
+  "classes": 10,
+  "invalid_format_ids": [
+    856,
+    10801,
+    14182,
+    15392
+  ],
+  "conforming_records": 16497,
+  "illustrative_row_split": {
+    "train_records": 14025,
+    "test_records": 2476,
+    "train_filenames": 592,
+    "test_filenames": 588,
+    "overlapping_test_filenames": 588,
+    "test_records_with_seen_filename": 2476
+  },
+  "filename_disjoint_metadata_control": {
+    "train_filenames": 503,
+    "test_filenames": 89,
+    "overlap": 0,
+    "class_order": [
+      [
+        "E_Coli",
+        "emb_agar"
+      ],
+      [
+        "E_Coli",
+        "macconkey_agar"
+      ],
+      [
+        "E_Coli",
+        "nutrients_agar"
+      ],
+      [
+        "Enterococcus",
+        "nutrients_agar"
+      ],
+      [
+        "Enterococcus",
+        "slantz_and_bartley_agar"
+      ],
+      [
+        "Salmonella",
+        "macconkey_agar"
+      ],
+      [
+        "Salmonella",
+        "nutrients_agar"
+      ],
+      [
+        "Salmonella",
+        "xld_agar"
+      ],
+      [
+        "Staphylococcus",
+        "msa_agar"
+      ],
+      [
+        "Staphylococcus",
+        "nutrients_agar"
+      ]
+    ],
+    "training_partition": [
+      {
+        "filename": "E_Coli(EMB_Agar)_1.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_10.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_11.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_12.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_13.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_14.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_15.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_17.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_18.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_19.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_2.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_20.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_21.jpg",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_22.jpg",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_23.jpg",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_24.jpg",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_27.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_28.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_29.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_3.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_30.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_32.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_33.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_36.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_37.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_38.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_39.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_4.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_40.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_41.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_42.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_43.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_44.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_45.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_46.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_47.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_48.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_49.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_5.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_50.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_51.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_52.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_53.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_54.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_56.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_57.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_58.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_59.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_60.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_7.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_8.png",
+        "class": [
+          "E_Coli",
+          "emb_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_1.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_10.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_11.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_12.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_13.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_14.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_15.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_17.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_18.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_19.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_2.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_20.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_21.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_22.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_23.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_24.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_27.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_28.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_29.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_3.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_30.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_32.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_33.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_36.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_37.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_38.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_39.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_4.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_40.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_41.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_42.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_43.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_44.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_45.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_46.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_47.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_48.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_49.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_5.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_50.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_51.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_52.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_53.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_54.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_56.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_57.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_58.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_59.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_60.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_7.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_8.png",
+        "class": [
+          "E_Coli",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_1.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_10.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_11.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_12.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_13.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_14.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_15.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_17.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_18.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_19.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_2.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_20.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_21.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_22.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_23.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_24.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_27.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_28.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_29.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_3.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_30.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_33.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_34.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_37.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_38.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_39.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_4.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_40.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_41.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_42.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_43.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_44.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_45.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_46.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_47.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_48.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_49.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_5.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_50.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_51.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_52.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_53.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_55.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_56.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_58.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_59.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_60.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_7.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_8.png",
+        "class": [
+          "E_Coli",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_1.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_10.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_11.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_12.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_13.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_14.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_15.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_17.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_18.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_19.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_2.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_20.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_21.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_22.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_23.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_24.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_27.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_28.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_29.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_3.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_30.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_32.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_33.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_36.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_37.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_38.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_39.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_4.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_40.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_41.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_42.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_43.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_44.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_45.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_46.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_47.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_48.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_49.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_5.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_50.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_51.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_52.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_53.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_54.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_56.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_57.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_58.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_59.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_60.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_7.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_8.png",
+        "class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)1.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)10.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)11.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)12.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)13.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)14.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)15.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)17.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)18.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)19.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)2.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)20.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)21.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)22.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)23.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)24.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)27.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)28.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)29.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)3.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)30.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)32.jpg",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)33.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)36.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)37.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)38.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)39.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)4.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)40.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)41.jpg",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)42.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)43.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)44.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)45.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)46.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)47.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)48.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)49.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)5.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)50.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)51.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)52.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)53.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)54.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)56.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)57.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)58.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)59.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)60.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)7.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)8.png",
+        "class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_1.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_10.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_11.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_12.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_13.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_14.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_15.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_17.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_18.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_19.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_2.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_20.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_21.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_22.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_23.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_24.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_27.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_28.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_29.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_3.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_30.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_32.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_33.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_36.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_37.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_38.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_39.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_4.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_40.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_46.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_47.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_48.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_49.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_5.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_50.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_51.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_52.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_53.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_54.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_56.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_57.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_58.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_59.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_60.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_7.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_8.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_9.png",
+        "class": [
+          "Salmonella",
+          "macconkey_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_1.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_10.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_11.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_12.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_13.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_14.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_15.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_17.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_18.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_19.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_2.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_20.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_21.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_22.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_23.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_24.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_27.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_28.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_29.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_3.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_30.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_32.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_33.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_36.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_37.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_38.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_39.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_4.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_40.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_41.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_42.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_43.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_44.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_45.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_46.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_47.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_48.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_49.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_5.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_50.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_51.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_52.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_53.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_54.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_56.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_57.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_58.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_59.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_60.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_7.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_8.png",
+        "class": [
+          "Salmonella",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_1.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_10.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_11.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_12.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_13.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_14.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_15.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_17.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_18.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_19.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_2.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_20.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_21.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_22.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_23.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_24.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_27.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_28.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_29.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_3.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_30.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_32.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_33.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_36.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_37.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_38.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_39.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_4.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_40.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_41.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_42.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_43.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_44.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_45.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_46.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_47.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_48.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_49.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_5.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_50.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_51.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_52.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_53.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_54.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_56.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_57.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_58.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_59.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_60.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_7.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_8.png",
+        "class": [
+          "Salmonella",
+          "xld_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_10.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_11.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_12.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_13.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_14.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_15.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_16.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_18.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_19.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_2.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_20.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_21.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_22.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_23.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_24.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_25.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_28.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_29.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_3.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_30.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_31.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_33.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_34.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_37.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_38.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_39.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_4.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_40.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_41.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_42.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_43.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_44.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_45.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_46.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_47.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_48.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_49.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_5.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_50.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_51.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_52.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_53.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_54.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_56.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_57.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_58.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_59.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_60.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_7.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_8.png",
+        "class": [
+          "Staphylococcus",
+          "msa_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_1.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_10.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_11.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_12.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_13.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_14.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_15.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_17.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_18.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_19.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_2.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_20.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_21.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_22.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_23.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_24.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_27.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_28.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_29.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_3.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_30.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_32.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_33.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_36.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_37.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_38.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_39.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_4.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_40.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_41.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_42.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_43.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_44.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_45.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_46.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_47.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_48.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_49.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_5.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_50.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_51.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_52.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_53.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_54.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_56.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_57.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_58.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_59.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_60.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_7.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_8.png",
+        "class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ]
+      }
+    ],
+    "predictions": [
+      {
+        "filename": "E_Coli(EMB_Agar)_16.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_25.jpg",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_26.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_31.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_34.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_35.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_55.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_6.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(EMB_Agar)_9.png",
+        "true_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "emb_agar"
+        ],
+        "medium": "emb_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_16.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_25.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_26.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_31.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_34.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_35.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_55.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_6.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(MacConkey_Agar)_9.png",
+        "true_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_16.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_25.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_26.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_32.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_35.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_36.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_54.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_6.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "E_Coli(Nutrients_Agar)_9.png",
+        "true_class": [
+          "E_Coli",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_16.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_25.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_26.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_31.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_34.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_35.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_55.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_6.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Nutrients_Agar)_9.png",
+        "true_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)16.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)25.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)26.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)31.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)34.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)35.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)55.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)6.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Enterococcus(Slantz_and_Bartley_Agar)9.png",
+        "true_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "slantz_and_bartley_agar"
+        ],
+        "medium": "slantz_and_bartley_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_16.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_25.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_26.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_31.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_34.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_35.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_55.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(MacConkey_Agar)_6.png",
+        "true_class": [
+          "Salmonella",
+          "macconkey_agar"
+        ],
+        "predicted_class": [
+          "E_Coli",
+          "macconkey_agar"
+        ],
+        "medium": "macconkey_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_16.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_25.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_26.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_31.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_34.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_35.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_55.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_6.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(Nutrients_Agar)_9.png",
+        "true_class": [
+          "Salmonella",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_16.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_25.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_26.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_31.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_34.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_35.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_55.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_6.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Salmonella(XLD_Agar)_9.png",
+        "true_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "predicted_class": [
+          "Salmonella",
+          "xld_agar"
+        ],
+        "medium": "xld_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_17.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_26.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_27.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_32.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_35.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_36.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_55.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_6.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(MSA_agar)_9.png",
+        "true_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "predicted_class": [
+          "Staphylococcus",
+          "msa_agar"
+        ],
+        "medium": "msa_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_16.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_25.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_26.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_31.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_34.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_35.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_55.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_6.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      },
+      {
+        "filename": "Staphylococcus(Nutrients_Agar)_9.png",
+        "true_class": [
+          "Staphylococcus",
+          "nutrients_agar"
+        ],
+        "predicted_class": [
+          "Enterococcus",
+          "nutrients_agar"
+        ],
+        "medium": "nutrients_agar"
+      }
+    ],
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "correct": 54,
+    "accuracy": 0.6067415730337079,
+    "balanced_accuracy": 0.6,
+    "macro_f1": 0.5092307692307692
+  }
+}

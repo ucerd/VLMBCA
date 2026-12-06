@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+Images/
+llava-bacterial-colonies-finetuned/
+evaluation_results/
+.env
+*.safetensors
+*.pt
+*.pth
+*.bin

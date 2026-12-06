@@ -1,0 +1,5 @@
+chainlit
+Pillow
+numpy
+opencv-python
+scikit-image
